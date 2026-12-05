@@ -83,7 +83,7 @@ importers:
         version: 7.3.2(supports-color@7.2.0)
       tsc-alias:
         specifier: ^1.8.15
-        version: 1.9.11
+        version: 1.9.12
       tsx:
         specifier: ^4.19.1
         version: 4.23.15
@@ -1731,8 +1731,8 @@ packages:
       typescript:
         optional: true
 
-  tsc-alias@1.9.11:
-    resolution: {integrity: sha512-UeNl29LWBH/Hi2eRY8vL3rreMvIlZnrbX2Gmyf8ybmYkwkX1OGlM50/YOvE09JGIA3heIokAJrzSG8KEghy/gA==}
+  tsc-alias@1.9.12:
+    resolution: {integrity: sha512-HjJkH/nESV8uTmxuuqJ69/qddm1ZEP5ODDw3VWjkfcd/SIgBzLRHZDOjYdMn0PhXNpDOF6Z1oOEkFdkTLDZ3sA==}
     engines: {node: '>=16.20.2'}
     hasBin: true
 
@@ -3584,7 +3584,7 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  tsc-alias@1.9.11:
+  tsc-alias@1.9.12:
     dependencies:
       chokidar: 3.6.0
       commander: 9.5.0
